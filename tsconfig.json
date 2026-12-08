@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
-    "target": "es6",
+    "target": "es2022",
+    "useDefineForClassFields": false,
     "module": "commonjs",
     "strict": true,
     "noImplicitAny": true,

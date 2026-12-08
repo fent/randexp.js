@@ -33,8 +33,8 @@ class RandExp {
       this.multiline = regexp.multiline;
       regexp = regexp.source;
     } else if (typeof regexp === 'string') {
-      this.ignoreCase = !!(m && m.indexOf('i') !== -1);
-      this.multiline = !!(m && m.indexOf('m') !== -1);
+      this.ignoreCase = Boolean(m?.includes('i'));
+      this.multiline = Boolean(m?.includes('m'));
     } else {
       throw Error('Expected a regexp or string');
     }
